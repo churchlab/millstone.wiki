@@ -36,6 +36,6 @@ For 1000 GB this would be $85/month or $1020/year for storage.
 
 ### Single Large Instance
 
-While a simple demo setup can be run under the [AWS Free Tier](http://aws.amazon.com/free/), the next requirement for any sizeable project will be getting extra storage space.
+Before going into the details of how to choose an instance, let's take the simple example of a single large instance that does everything locally. True, a simple demo setup of Millstone can be run under the [AWS Free Tier](http://aws.amazon.com/free/), but any interesting project will require sufficient storage space to upload data and handle intermediate calculations. Thus the simplest implementation would be a single large instance that has all the computing and storage that you would need. Specifically, you would need to pay for the instance, as well as for the EBS storage to go with it. Local instance storage is lost when the machine shuts down, so we'll avoid relying on local storage altogether for this discussion. The benefit of local instance storage might be speed, but we haven't had time to research those specs yet.
 
-TODO
+TODO: finish
