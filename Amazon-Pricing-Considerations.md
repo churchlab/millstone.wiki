@@ -36,8 +36,10 @@ For 1000 GB this would be $50/month or $600/year for storage.
 S3: $0.085 per GB-month  
 For 1000 GB this would be $85/month or $1020/year for storage.
 
-### Single Large Instance
+### Case Study: Single Large Instance
 
-Before going into the details of how to choose an instance, let's take the simple example of a single large instance that does everything locally. True, a simple demo setup of Millstone can be run under the [AWS Free Tier](http://aws.amazon.com/free/), but any interesting project will require sufficient storage space to upload data and handle intermediate calculations. Thus the simplest implementation would be a single large instance that has all the computing and storage that you would need. Specifically, you would need to pay for the instance, as well as for the EBS storage to go with it. Local instance storage is lost when the machine shuts down, so we'll avoid relying on local storage altogether for this discussion. The benefit of local instance storage might be speed, but we haven't had time to research those specs yet.
+Before going into the details of how to choose an instance and storage combo, let's go through a case study of a single large instance based on a single, large EBS instance. True, a simple demo setup of Millstone can be run under the [AWS Free Tier](http://aws.amazon.com/free/), but any interesting project will require sufficient storage space to upload data and handle intermediate calculations. Thus the simplest implementation would be a single large instance that has all the computing and storage that you would need. For now, We won't consider local instance storage since it is lost when the machine shuts down. There might be a speed benefit to local instance storage, so that's an optimization TODO for later.
 
-A good general purpose instance is m1.large, which gives you 7.5 GB of memory and 4 ECU's (Amazon's word for processors). 
+For a project like Fix rE. Coli which has 96 samples, we may need as much as 1 TB of storage, so we'll allocate an instance with that much EBS storage. We then want to create a machine with a few cores (one core per alignment) and at least 4 GB of RAM (this is what we've tested the pipeline with locally). Let's go with the c3.xlarge machine, which gives us 14 ECUs and 7.5 GB of RAM, costing $0.15/hour, or $108/month. This comes out to $158/month for instance and storage, assuming no optimizations.
+
+However, since we only really need the CPUs while performing alignments, the idea is that we can then transplant the EBS to a smaller machine afterward.
