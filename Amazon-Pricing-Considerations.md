@@ -17,20 +17,21 @@ S3 (Simple Storage Service): Web storage that does not need to be pre-allocated.
 **NOTE: We are ignoring I/O costs in the calculations below.**
 
 Source:
-<http://aws.amazon.com/ec2/pricing/>
-<http://aws.amazon.com/ebs/pricing/>
+
+<http://aws.amazon.com/ec2/pricing/>  
+<http://aws.amazon.com/ebs/pricing/>  
 <http://aws.amazon.com/s3/pricing/>
 
-EC2 Micro instance: $0.020 per hour
+EC2 Micro instance: $0.020 per hour  
 This comes out to $0.50 per day = $15 per month
 
-EC2 m1.large instance: $0.240 per hour
+EC2 m1.large instance: $0.240 per hour  
 This comes out to $5.76 per day = $173 per month
 
-EBS: $0.05 per GB-month
+EBS: $0.05 per GB-month  
 For 1000 GB this would be $50/month or $600/year for storage.
 
-S3: $0.085 per GB-month
+S3: $0.085 per GB-month  
 For 1000 GB this would be $85/month or $1020/year for storage.
 
 ### Single Large Instance
