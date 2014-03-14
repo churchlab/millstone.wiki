@@ -53,7 +53,7 @@ I thought I had come up with a simple solution to swapping the hardware running 
 1. Stop the instance you want to upgrade add detach its root EBS
 2. Start a second instance with the desired hardware specs
 3. Stop that second instance and detach its root EBS
-4. Attach the root EBS of the first instance to this second instance
+4. Attach the root EBS of the first instance to this second instance [at root port /dev/sda1]
 5. Start up the first instance (feel free to delete the second instance and its throwaway root EBS)
 
 The problem with this idea is that it appears an EBS volume can only be bound to an instance in the same zone. If you can't get a new machine in another zone, then this doesn't work.
