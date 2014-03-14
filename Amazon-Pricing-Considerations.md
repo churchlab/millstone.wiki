@@ -43,3 +43,16 @@ Before going into the details of how to choose an instance and storage combo, le
 For a project like Fix rE. Coli which has 96 samples, we may need as much as 1 TB of storage, so we'll allocate an instance with that much EBS storage. We then want to create a machine with a few cores (one core per alignment) and at least 4 GB of RAM (this is what we've tested the pipeline with locally). Let's go with the c3.xlarge machine, which gives us 14 ECUs and 7.5 GB of RAM, costing $0.15/hour, or $108/month. This comes out to $158/month for instance and storage, assuming no optimizations.
 
 However, since we only really need the CPUs while performing alignments, the idea is that we can then transplant the EBS to a smaller machine afterward.
+
+#### Tangent: On EC2 Brain Transplants
+
+I thought I had come up with a simple solution to swapping the hardware running a monolithic instance of Millstone. The steps to the idea are:
+1. Stop the instance you want to upgrade add detach its root EBS
+2. Start a second instance with the desired hardware specs
+3. Stop that second instance and detach its root EBS
+4. Attach the root EBS of the first instance to this second instance
+5. Start up the first instance (feel free to delete the second instance and its throwaway root EBS)
+
+The problem with this idea is that it appears an EBS volume can only be bound to an instance in the same zone. If you can't get a new machine in another zone, then this doesn't work.
+
+However, a potential solution to this problem is to clone the instance as an AMI and reassign it that way.
