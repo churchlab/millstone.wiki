@@ -46,6 +46,8 @@ However, since we only really need the CPUs while performing alignments, the ide
 
 #### Tangent: On EC2 Brain Transplants
 
+Also see: <http://alestic.com/2010/05/ec2-move-ebs-boot-instance>
+
 I thought I had come up with a simple solution to swapping the hardware running a monolithic instance of Millstone. The steps to the idea are:
 
 1. Stop the instance you want to upgrade add detach its root EBS
