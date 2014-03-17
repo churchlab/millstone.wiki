@@ -9,3 +9,4 @@
 * Copying root EBS between instances
 * Vagrant
 * General data upload questions
+* Should we open source this?
