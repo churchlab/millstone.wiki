@@ -19,7 +19,7 @@ https://github.com/chapmanb/cloudbiolinux/blob/master/doc/intro/gettingStarted_C
 
 6. In 'Tag instance', fill in an informative value for the 'Name' key. I like the name to include the date it was created and a description of what the instance is running (e.g. 2014_04_01_mutate_all_the_things).
 
-7. For security group, configure a group appropriate to your needs. Most users will want to create a security group with all of the following open (**NOTE**: This will make your instance publically visible):
+7. For security group, configure a group appropriate to your needs. Most users will want to create a security group with all of the following open (**NOTE**: This will make your instance publically visible, but login is still required.):
     * All ICMP
     * All TCP
     * All UDP
