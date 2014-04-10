@@ -39,7 +39,19 @@ To ssh in:
 (If permissions fail, chmod the key's permissions to 700)
 
 
-Once logged in via ssh:
+### Troubleshooting:
+I can log in via SSH but the web interface doesn't load!
 
+     You've probably forgotten to allow access to your instance through web interfaces. This can be fixed by adding the following connections to your security group:
+    * All ICMP
+    * All TCP
+    * All UDP
+
+You can do this by going to the Network & Security -> Security Groups section of the EC2 dashboard and editing the security group that you created in your instance. If you've forgotten this can be found in the main instance dash on the far right under security groups. Click on that and you should be able to edit inbound rules by right clicking on the Group ID
+
+
+I've managed to load the webpage but get a 502 bad gateway error!
+
+     Millstone is probably loading up, try again in a few minutes. If it still contact Gleb :D. 
 
 
