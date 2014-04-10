@@ -50,8 +50,16 @@ I can log in via SSH but the web interface doesn't load!
   You can do this by going to the Network & Security -> Security Groups section of the EC2 dashboard and editing the security group that you created in your instance. If you've forgotten this can be found in the main instance dash on the far right under security groups. Click on that and you should be able to edit inbound rules by right clicking on the Group ID
 
 
+
 I've managed to load the webpage but get a 502 bad gateway error!
 
-  Millstone is probably loading up, try again in a few minutes. If it still contact Gleb :D. 
+  Millstone is probably loading up, try again in a few minutes. If it still doesn't work contact Gleb :D. 
+
+
+
+Help! Registration is closed
+
+This shouldn't be seen once millstone is open to the public, so contact Gleb or Dan about this. You might have used the pre-release instance 
+
 
 
