@@ -44,7 +44,14 @@ To ssh in:
 Confirm that Millstone is installed and working properly by going to the web page you found above. You should be greeted with a webpage that asks you to create a project. Click create a project or log in (upper right) to the admin account that comes with a fresh Millstone install. This will put you back to the main page where you can select create a new project. 
 
 ### Moving your data over:
-Once you've confirmed that Millstone is working properly
+Once you've confirmed that Millstone is working properly, ssh into your server to confirm that your key pair is working properly and that you're comfortable with Millstone's structure (see GitHub's main discussion of how to use ssh keys for a primer if you run into key issues). If you followed the default creation guidelines, you likely have a elastic cloud storage instance created along with your main storage - it's recommended that you place your sequence storage on the ECS for future use and stability reasons. As Millstone is linux based, follow amazon's instructions on how to mount an ECS instance for use (http://docs.aws.amazon.com/AWSEC2/latest/UserGuide/ebs-using-volumes.html). Usually your ECS instance will be named xvdb, but this may be different for your compute node. Once your drive is mounted, navigate and create a new folder for your sequences to reside in (here, Seq). In this case, we have a folder at /mnt/xvdb/Seq. 
+
+Place the files that you wish to put on the Millstone server into a single folder for ease of use, and use rsync or scp to transfer over the files using the url and login you found early for ssh logins. Briefly, you want something like this:
+
+    scp -r -i ~/.ssh/PATH-TO-KEY /PATH-TO-FOLDER-YOUR-COMPUTER ubuntu@ec2-YOUR-NODE.compute-1.amazonaws.com:/PATH-TO-FOLDER-INSTANCE 
+
+where -r indicates that we want to move over a folder, -i indicates that we want to move over a key, /PATH-TO-FOLDER-YOUR-COMPUTER is where you put the files millstone wants to use, YOUR-NODE is the url that amazon gives you, and PATH-TO-FOLDER-INSTANCE is the location of the folder where we want our sequences to go. This may take some time so go get a coffee and start working on setting up that project
+
 
 ### Creating a new project:
 
