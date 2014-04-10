@@ -30,7 +30,7 @@ It takes about 5-10 minutes for the instance to launch and all bootstrapping to 
 
 ### Accessing your instance
 
-From the web, visit: ec2-xx-xx-xx-xx.compute-1.amazonaws.com (replacing the x's)
+From the web, visit: ec2-xx-xx-xx-xx.compute-1.amazonaws.com (replacing the x's). This can be found by going to "Instances" and finding your created instance 
 
 To ssh in:
 
