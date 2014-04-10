@@ -1,1 +1,1 @@
-Welcome to the genome-designer-v2 wiki!
+Welcome to the Millstone wiki. This is a works in progress. As pages reach maturity, we'll link them in the index below. Otherwise, feel free to look through all pages for raw but possibly incorrect / out-of-date information.
