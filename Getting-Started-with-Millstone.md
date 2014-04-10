@@ -30,11 +30,16 @@ It takes about 5-10 minutes for the instance to launch and all bootstrapping to 
 
 ### Accessing your instance
 
-From the web, visit: ec2-xx-xx-xx-xx.compute-1.amazonaws.com (replacing the x's). This can be found by going to "Instances" and finding your created instance. The webpage to go to can be found under Public DNS
+From the web, visit: ec2-xx-xx-xx-xx.compute-1.amazonaws.com (replacing the x's). This can be found by going to "Instances" and finding your created instance. The webpage to go to can be found under Public DNS. It may take some time for your instance to initialize, wait until all status checks are completed before attempting to log in. 
 
 To ssh in:
 
     ssh -i ~/.ssh/your-key.pem ubuntu@ec2-xx-xx-xx-xx.compute-1.amazonaws.com
+
+(If permissions fail, chmod the key's permissions to 700)
+
+
+Once logged in via ssh:
 
 
 
