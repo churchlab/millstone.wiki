@@ -54,7 +54,7 @@ where -r indicates that we want to move over a folder, -i indicates that we want
 
 We recommend you use rsync as it is a bit less dumb than scp. Using the same conventions, it should look like this:
 
-rsync -rav -e "ssh -i /FULL-PATH-TO-KEY" /PATH-TO-FOLDER-YOUR-COMPUTER ubuntu@ec2-YOUR-NODE.compute-1.amazonaws.com:/PATH-TO-FOLDER-INSTANCE --progress
+     rsync -rav -e "ssh -i /FULL-PATH-TO-KEY" /PATH-TO-FOLDER-YOUR-COMPUTER ubuntu@ec2-YOUR-NODE.compute-1.amazonaws.com:/PATH-TO-FOLDER-INSTANCE --progress
 
 Once this is done your files should be on the cloud! Check using ls to make sure everything is there and move on. 
 
