@@ -65,6 +65,7 @@ I can log in via SSH but the web interface doesn't load!
 * All ICMP
 * All TCP
 * All UDP
+
 You can do this by going to the Network & Security -> Security Groups section of the EC2 dashboard and editing the security group that you created in your instance. If you've forgotten this can be found in the main instance dash on the far right under security groups. Click on that and you should be able to edit inbound rules by right clicking on the Group ID
 
 
