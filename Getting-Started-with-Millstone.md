@@ -38,6 +38,21 @@ To ssh in:
 
 (If permissions fail, chmod the key's permissions to 700)
 
+### Initial Millstone start
+(Currently, account creation does not exist. This is written using the current build where there exists a prebuilt admin account that you can log into and use)
+
+Confirm that Millstone is installed and working properly by going to the web page you found above. You should be greeted with a webpage that asks you to create a project. Click create a project or log in (upper right) to the admin account that comes with a fresh Millstone install. This will put you back to the main page where you can select create a new project. 
+
+### Moving your data over:
+Once you've confirmed that Millstone is working properly
+
+### Creating a new project:
+
+You will the prompted to give a short name to a project - this is currently unchangable so chose wisely! If you get stuck or don't like what you picked, exit back to the main millstone page and click on your project's new name to delete it. 
+
+Once you've picked a name for the project, you'll be asked to set a name for the alignment. The main difference here is that an alignment consists of a one-to-one pair with a reference genome - name accordingly. (Current versions lack a next button here to page through the alignment creation steps, but your name for the alignment is saved, and can be advanced by clicking along the bar under Create Alignment. 
+
+Add a reference genome to your project by clicking the new button, and selecting load file from NCBI - Simply fill in the accession number (of the form NC_XXXXXX.X or similar) and give the reference genome a name. If you'd like to use a custom reference, place the file on the server using SCP or similar and give Millstone the absolute server path to your custom file. 
 
 ### Troubleshooting:
 I can log in via SSH but the web interface doesn't load!
