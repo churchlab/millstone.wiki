@@ -97,4 +97,6 @@ Millstone just sits there after importing a template file
 
 >This could be any number of things. If your template file is formatted correctly, it could be a completely out of space error, so check that you've got room on your drive containing Millstone. File formatting is often the biggest problem in this stage, so be careful that you've escaped spaces in file names. Also, make sure you're saving your file with unix line breaks. This seems to be the cause of 90% of silent failures during the template upload process (n=3) 
 
+I want to make sure everything's going right, where can I find the logs?
 
+>The logs are by default at /var/log/supervisor
