@@ -29,9 +29,13 @@ Navigate to the millstone `docs/` directory and run:
 
     make html
 
-This generates the directory `docs/_build/`. This is not committed to the Github (included in .gitignore).
+This generates the directory `docs/_build/`. Do not commit this ot Github (.gitignore should prevent this auotmatically).
 
-Open `docs/_build/html/index.html`
+To preview your changes, open `docs/_build/html/index.html`.
+
+In order to view changes, once again run:
+
+    make html
 
 ## Summary
 
