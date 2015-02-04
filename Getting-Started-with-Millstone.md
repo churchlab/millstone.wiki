@@ -9,7 +9,7 @@ https://github.com/chapmanb/cloudbiolinux/blob/master/doc/intro/gettingStarted_C
 
 1. In the [EC2 console](https://console.aws.amazon.com/ec2/v2/home), navigate to Instances, then press the Launch Instance button. This will launch a wizard that walks you through setting up a new instance. The following steps provide instructions for configuring this instance.
 
-2. In the new instance wizard, choose the latest Millstone AMI. Make sure you're in the N. Virginia instance (upper right dropdown)
+2. In the new instance wizard, search for 'Millstone', choose the latest Millstone AMI. As of this writing, the most current is `millstone_combined_2015_02_03`. Make sure you're in the N. Virginia instance (upper right dropdown)
 
 3. On the 'Choose instance type' tab, select an instance according to your needs. We recommend m3.medium (select General Purpose on the left).
 
