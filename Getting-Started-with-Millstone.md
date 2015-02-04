@@ -26,7 +26,7 @@ https://github.com/chapmanb/cloudbiolinux/blob/master/doc/intro/gettingStarted_C
     * SSH
 8. Continue to the final tab where you'll press 'Launch the instance'. Select or create a key. If you create the key, download and save the private key. (**NOTE:** If you lose the private key there's no way to ssh back into your instance. You'll have to terminate it and create a new one.)
 
-It takes about 5-10 minutes for the instance to launch and all bootstrapping to finished, after which your Millstone is ready to grind!
+It takes about 5-10 minutes for the instance to launch and all bootstrapping to finish, after which your Millstone is ready to grind!
 
 ### Accessing your instance
 
