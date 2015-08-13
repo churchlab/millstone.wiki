@@ -4,15 +4,17 @@ Tool-specific directions:
 
 ## Lumpy
 
-*last update 7/9/15*
+*last updated 8/13/15*
+
+Must do separately for each architecture (i.e. linux and darwin):
 
 Grab our branch of Lumpy
 
-    git clone git@github.com:glebkuznetsov/lumpy-sv.git
+    git clone git@github.com:churchlab/lumpy-sv.git
 
 Track latest fixed branch
 
-    git checkout -b l-merge-fixes origin/l-merge-fixes
+    git checkout -b millstone origin/millstone
 
 Build
     
@@ -22,7 +24,7 @@ Create new directory to store contents of lumpy.
 
 Copy contents of `bin/` to new directory. Copy entire scripts/ dir to new directory.
 
-Overwrite lumpyexpress.config with our version in config/lumpyexpress.config.
+Overwrite lumpyexpress.config with the version in the millstone repo at config/lumpyexpress.config.
 
 From inside of new lumpy directory, run (replacing architecture appropriately):
 
