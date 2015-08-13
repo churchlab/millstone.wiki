@@ -1,1 +1,0 @@
-We need a way to verify that a Variant Set being uploaded belongs to a chromosome on the Variant Set's reference genome.  Currently reference genomes only keep track of the number of chromosomes, so I will add a one-to-many field in the reference genome model to contain the chromosomes belonging to that genome which will be queried when adding a new variant set.
