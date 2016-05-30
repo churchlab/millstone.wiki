@@ -6,7 +6,9 @@
 ```
 2) Obtain AWS S3 credentials for the user account. I already had these in    ~/Dropbox/Backup/Admin/churchlabaws/gleb_churchlabaws_credentials.csv
 ​
+
 3) Run `aws configure` and enter above credentials. For region, use 'us-east-1’.
+
 ​
 4) Check that you have access to s3 bucket:
 ```​
