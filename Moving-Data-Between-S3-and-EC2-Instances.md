@@ -4,7 +4,7 @@
 ```
     sudo apt-get install awscli
 ```
-2) Obtain AWS S3 credentials for the user account. This should be `username.csv` and looks like:
+2) Obtain AWS S3 credentials for the user account. This should be `<username>.csv` and looks like:
 
 ```
 User Name	Password	Direct Signin Link
