@@ -30,11 +30,11 @@ User Name	Access Key Id	Secret Access Key
 2) Copy data from EBS to S3
 ​
 ```
-     aws s3 cp --recursive recoli s3://my-s3-bucket
+     aws s3 cp --recursive local_dir/ s3://my-s3-bucket
 ```
 
 You can also use `sync` in this direction, which is useful for copying to and from S3 simultaneously (instance -> S3 -> instance).
 
 ```
-aws s3 sync my-s3-bucket/ local_dir/
+aws s3 sync local_dir/ s3://my-s3-bucket
 ```
