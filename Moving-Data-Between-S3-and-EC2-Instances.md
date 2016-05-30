@@ -4,31 +4,23 @@
 ```
     sudo apt-get install awscli
 ```
-2) Obtain AWS S3 credentials for the user account. This should be `<username>.csv` and looks like:
+2) Obtain AWS S3 credentials for the user account. Go to Identity and Access Management at
+https://console.aws.amazon.com/iam/home. Select your username, go to 'User Actions', and then go to 'Manage Access Keys' and create and download new access key. It should look like:
 
 ```
-User Name	Password	Direct Signin Link
-<username>	<password>	https://<redacted>.signin.aws.amazon.com/console
+User Name	Access Key Id	Secret Access Key
+<username>	<key id>	<secret key>
 ```
-​
 
 3) Run `aws configure` and enter above credentials. For region, use 'us-east-1’.
 
-​
-4) Check that you have access to s3 bucket:
-```​
-    ubuntu@ip-172-30-3-53:~$ aws s3 ls
-    2015-05-13 00:37:05 dependence-data
-    2015-05-30 17:05:25 fix-recoli-data
-    2015-06-08 07:36:52 flu-antibody-data
-    2015-05-20 18:47:07 hiv-antibody-data
-    2016-02-09 23:17:00 mgnstorage
-    2014-04-29 18:31:01 weitzman_yeast_data
-```
+
+4) Check that you have access to s3 bucket with `aws s3 ls`.
+
 5) Copy entire directory. I recommend using `sync` rather than `cp`. Note this part tends to hang sometimes, so just ctrl+c and run it again. By `sync`, the process will resume.
 
 ```​
-     aws s3 sync s3://fix-recoli-data fix-recoli-data/
+     aws s3 sync s3://my-s3-bucket local_dir/
 ```
 ​
 ## To copy data from EBS to S3:
@@ -38,5 +30,11 @@ User Name	Password	Direct Signin Link
 2) Copy data from EBS to S3
 ​
 ```
-     aws s3 cp --recursive recoli s3://recoli-c321-data
+     aws s3 cp --recursive recoli s3://my-s3-bucket
+```
+
+You can also use `sync` in this direction, which is useful for copying to and from S3 simultaneously (instance -> S3 -> instance).
+
+```
+aws s3 sync my-s3-bucket/ local_dir/
 ```
