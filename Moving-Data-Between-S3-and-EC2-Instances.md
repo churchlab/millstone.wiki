@@ -2,9 +2,10 @@
 ​
 1. Install awscli:
 ​
+
     sudo apt-get install awscli
-​
-2. Obtain AWS S3 credentials for the user account. I already had these in ~/Dropbox/Backup/Admin/churchlabaws/gleb_churchlabaws_credentials.csv
+
+2. Obtain AWS S3 credentials for the user account. I already had these in    ~/Dropbox/Backup/Admin/churchlabaws/gleb_churchlabaws_credentials.csv
 ​
 3. Run `aws configure` and enter above credentials. For region, use 'us-east-1’.
 ​
